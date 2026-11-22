@@ -1,6 +1,5 @@
 {
   "minVersion": "0.1",
-  "headerImage": "https://jimkanuo.github.io/apt-repo/depictions/screencore/banner_header.jpg",
   "tintColor": "#4A9EFF",
   "class": "DepictionTabView",
   "tabs": [
@@ -9,66 +8,8 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionImageView",
-          "URL": "https://jimkanuo.github.io/apt-repo/depictions/screencore/banner.jpg",
-          "width": 390,
-          "height": 208,
-          "cornerRadius": 12,
-          "alignment": 1,
-          "xPadding": 0
-        },
-        {
-          "class": "DepictionHeaderView",
-          "title": "功能与手势"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
           "class": "DepictionMarkdownView",
           "markdown": "**ScreenCore-窗口调度版**\n\n在原版分屏小窗上做窗口调度增强，让每一扇窗口都能随手操作。\n\n- **左上角图标** 点击全屏，再点还原\n- **长按图标** 唤出侧边收藏栏，上下滑动切换应用\n- **长按收藏 App 原地松手** 另开独立窗口\n- **左右边缘内滑** 临时放大画面，松手还原\n- **底部上滑** 收起小窗到灵动岛，点击呼回\n\n另含橘子七工作台、Duo 横竖分屏、抽屉模式与多种窗口消散动画。\n\n装好重启 SpringBoard 生效。",
-          "useSpacing": true
-        },
-        {
-          "class": "DepictionHeaderView",
-          "title": "详细信息"
-        },
-        {
-          "class": "DepictionSeparatorView"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "版本",
-          "text": "2.0.3+windowscheduler.12-79.duo3.148"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "作者",
-          "text": "kanuo"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "原版",
-          "text": "SuSu（苏苏）"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "包标识",
-          "text": "com.susudear.screencore"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "兼容系统",
-          "text": "iOS 15.0 – 17.3.1"
-        },
-        {
-          "class": "DepictionTableTextView",
-          "title": "价格",
-          "text": "完全免费"
-        },
-        {
-          "class": "DepictionMarkdownView",
-          "markdown": "**鸣谢 SuSu（苏苏）** —— 原版 ScreenCore 的开发者，本版在其基础上做窗口调度增强，原版组件全部保留。",
           "useSpacing": true
         }
       ]
