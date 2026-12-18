@@ -31,7 +31,14 @@ shopt -u nullglob
 
 # Running from the root keeps each Filename relative: debs/<file>.deb.
 if ((${#packages[@]} > 0)); then
-  apt-ftparchive packages debs > "$work_dir/Packages"
+  # The two original lite60 archives lack Sileo links. Keep their bytes intact.
+  apt-ftparchive packages debs | awk '
+    /^Filename: debs\/com\.minis\.rainbowkeyboard_1\.0\.26~lite60_iphoneos-arm64e?\.deb$/ {
+      print "Icon: https://jimkanuo.github.io/apt-repo/depictions/rainbowkeyboard/icon.png"
+      print "SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.minis.rainbowkeyboard-lite60.json"
+    }
+    { print }
+  ' > "$work_dir/Packages"
 else
   : > "$work_dir/Packages"
 fi
