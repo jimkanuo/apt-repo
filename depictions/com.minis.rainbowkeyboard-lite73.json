@@ -1,0 +1,15 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "headerImage": "https://jimkanuo.github.io/apt-repo/depictions/rainbowkeyboard/banner-lite60.jpg",
+  "tintColor": "#16806A",
+  "tabs": [{
+    "class": "DepictionStackView",
+    "tabname": "详情",
+    "views": [{
+      "class": "DepictionMarkdownView",
+      "markdown": "23 款主题，适配 iOS 原生键盘与微信输入法的九宫格和 26 键。支持琉璃底光、霓虹扩散和候选词渐变。双排快捷工具栏随键盘缩放，适配悬浮窗口。",
+      "useSpacing": true
+    }]
+  }]
+}
